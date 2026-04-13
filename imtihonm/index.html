@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUXE — Modern E-Commerce</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+  <header class="header" id="header">
+    <div class="header__top">
+      <div class="header__top-inner container">
+        <span class="header__announcement">✦ FREE SHIPPING ON ORDERS OVER $75 &nbsp;·&nbsp; USE CODE <strong>LUXE15</strong> FOR 15% OFF</span>
+        <div class="header__top-actions">
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+            <span class="theme-toggle__icon theme-toggle__sun">☀︎</span>
+            <span class="theme-toggle__icon theme-toggle__moon">☽</span>
+          </button>
+          <a href="#" class="header__top-link">Track Order</a>
+          <a href="#" class="header__top-link">Help</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header__main container">
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <a href="#" class="header__logo">
+        <span class="header__logo-text">LUXE</span>
+        <span class="header__logo-sub">BOUTIQUE</span>
+      </a>
+
+      <nav class="header__nav" id="mainNav">
+        <a href="#" class="header__nav-link active">Home</a>
+        <a href="#shop" class="header__nav-link">Shop</a>
+        <a href="#" class="header__nav-link">Collections</a>
+        <a href="#" class="header__nav-link">Sale <span class="badge-hot">HOT</span></a>
+        <a href="#" class="header__nav-link">About</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="header__action-btn" id="searchToggle" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+        </button>
+        <button class="header__action-btn" id="wishlistBtn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="header__action-count" id="wishlistCount">0</span>
+        </button>
+        <button class="header__action-btn cart-btn" id="cartBtn" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="header__action-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-bar" id="searchBar">
+      <div class="container">
+        <div class="search-bar__inner">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+          <input type="text" id="searchInput" placeholder="Search for products, brands, categories…" autocomplete="off" />
+          <button class="search-bar__close" id="searchClose">✕</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════ HERO BANNER ═══════════════════════════ -->
+  <section class="hero">
+    <div class="hero__slides" id="heroSlides">
+      <div class="hero__slide hero__slide--1 active">
+        <div class="container hero__content">
+          <span class="hero__eyebrow">New Season Arrivals</span>
+          <h1 class="hero__title">Elevate Your <em>Style</em><br>This Season</h1>
+          <p class="hero__sub">Discover curated collections from the world's most coveted brands.</p>
+          <div class="hero__ctas">
+            <a href="#shop" class="btn btn--primary">Shop Now</a>
+            <a href="#" class="btn btn--ghost">Explore Looks</a>
+          </div>
+        </div>
+        <div class="hero__badge">NEW<br>ARRIVALS<br>SS26</div>
+      </div>
+      <div class="hero__slide hero__slide--2">
+        <div class="container hero__content">
+          <span class="hero__eyebrow">Limited Time Offer</span>
+          <h1 class="hero__title">Up To <em>50% Off</em><br>Summer Edit</h1>
+          <p class="hero__sub">Premium pieces at extraordinary prices — only while stocks last.</p>
+          <div class="hero__ctas">
+            <a href="#shop" class="btn btn--primary">Shop Sale</a>
+            <a href="#" class="btn btn--ghost">View All Deals</a>
+          </div>
+        </div>
+        <div class="hero__badge">SALE<br>UP TO<br>50%</div>
+      </div>
+    </div>
+    <div class="hero__dots" id="heroDots">
+      <button class="hero__dot active" data-slide="0"></button>
+      <button class="hero__dot" data-slide="1"></button>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ PROMO BANNERS ═══════════════════════════ -->
+  <section class="promo-strip container">
+    <div class="promo-card promo-card--1">
+      <span class="promo-card__label">FREE SHIPPING</span>
+      <p class="promo-card__text">On all orders over $75</p>
+    </div>
+    <div class="promo-card promo-card--2">
+      <span class="promo-card__label">EASY RETURNS</span>
+      <p class="promo-card__text">30-day hassle-free returns</p>
+    </div>
+    <div class="promo-card promo-card--3">
+      <span class="promo-card__label">SECURE PAYMENT</span>
+      <p class="promo-card__text">100% secure transactions</p>
+    </div>
+    <div class="promo-card promo-card--4">
+      <span class="promo-card__label">24/7 SUPPORT</span>
+      <p class="promo-card__text">Dedicated customer care</p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CATEGORIES ═══════════════════════════ -->
+  <section class="categories container" id="categories">
+    <div class="section-header">
+      <h2 class="section-title">Shop by Category</h2>
+      <a href="#shop" class="section-link">View All →</a>
+    </div>
+    <div class="categories__grid" id="categoriesGrid">
+      <!-- Populated by JS -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ SALE BANNER ═══════════════════════════ -->
+  <section class="sale-banner">
+    <div class="container sale-banner__inner">
+      <div class="sale-banner__content">
+        <span class="sale-banner__tag">FLASH SALE</span>
+        <h2 class="sale-banner__title">Summer Collection<br><em>Up to 50% OFF</em></h2>
+        <p class="sale-banner__sub">Limited time offer — ends midnight Sunday</p>
+        <a href="#shop" class="btn btn--white">Shop the Sale</a>
+      </div>
+      <div class="sale-banner__decor">
+        <div class="sale-banner__circle">50%<br><small>OFF</small></div>
+        <div class="sale-banner__ticker">SALE · SALE · SALE · SALE · SALE · SALE · SALE · SALE ·&nbsp;</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ SHOP SECTION ═══════════════════════════ -->
+  <section class="shop container" id="shop">
+    <div class="section-header">
+      <h2 class="section-title">All Products</h2>
+      <div class="shop__controls">
+        <span class="shop__count" id="productCount">Loading…</span>
+        <select class="sort-select" id="sortSelect">
+          <option value="default">Sort: Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="rating">Top Rated</option>
+          <option value="name">Name A–Z</option>
+        </select>
+        <div class="view-toggle">
+          <button class="view-btn active" id="gridViewBtn" aria-label="Grid view">⊞</button>
+          <button class="view-btn" id="listViewBtn" aria-label="List view">☰</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="shop__layout">
+      <!-- ── SIDEBAR ── -->
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar__header">
+          <h3 class="sidebar__title">Filters</h3>
+          <button class="sidebar__clear" id="clearFilters">Clear All</button>
+        </div>
+
+        <!-- Price Range -->
+        <div class="filter-group">
+          <h4 class="filter-group__title">Price Range</h4>
+          <div class="price-range">
+            <div class="price-range__inputs">
+              <input type="number" id="priceMin" placeholder="Min" min="0" max="2000" value="0" />
+              <span>—</span>
+              <input type="number" id="priceMax" placeholder="Max" min="0" max="2000" value="2000" />
+            </div>
+            <input type="range" id="priceRange" min="0" max="2000" value="2000" class="range-slider" />
+            <div class="price-range__labels"><span>$0</span><span id="priceRangeLabel">$2000</span></div>
+          </div>
+        </div>
+
+        <!-- Category -->
+        <div class="filter-group">
+          <h4 class="filter-group__title">Category</h4>
+          <div class="filter-list" id="categoryFilters">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Rating -->
+        <div class="filter-group">
+          <h4 class="filter-group__title">Min Rating</h4>
+          <div class="rating-filter" id="ratingFilter">
+            <button class="rating-btn active" data-rating="0">All</button>
+            <button class="rating-btn" data-rating="3">3★+</button>
+            <button class="rating-btn" data-rating="4">4★+</button>
+            <button class="rating-btn" data-rating="4.5">4.5★+</button>
+          </div>
+        </div>
+
+        <!-- Colors -->
+        <div class="filter-group">
+          <h4 class="filter-group__title">Color</h4>
+          <div class="color-swatches" id="colorSwatches">
+            <button class="color-swatch active" data-color="all" style="background: linear-gradient(135deg,#ff6b6b,#4ecdc4,#45b7d1,#96ceb4)" title="All"></button>
+            <button class="color-swatch" data-color="black" style="background:#111" title="Black"></button>
+            <button class="color-swatch" data-color="white" style="background:#f5f5f5;border:1px solid #ddd" title="White"></button>
+            <button class="color-swatch" data-color="red" style="background:#e74c3c" title="Red"></button>
+            <button class="color-swatch" data-color="blue" style="background:#3498db" title="Blue"></button>
+            <button class="color-swatch" data-color="green" style="background:#2ecc71" title="Green"></button>
+            <button class="color-swatch" data-color="gold" style="background:#f1c40f" title="Gold"></button>
+          </div>
+        </div>
+
+        <!-- Mobile close -->
+        <button class="sidebar__close-btn" id="sidebarClose">✕ Close Filters</button>
+      </aside>
+
+      <!-- ── PRODUCT GRID ── -->
+      <div class="products-area">
+        <!-- Active Filters -->
+        <div class="active-filters" id="activeFilters"></div>
+
+        <!-- Loading -->
+        <div class="loading-state" id="loadingState">
+          <div class="loading-spinner"></div>
+          <p>Curating your collection…</p>
+        </div>
+
+        <!-- Error -->
+        <div class="error-state hidden" id="errorState">
+          <p>⚠ Failed to load products. <button onclick="app.init()">Retry</button></p>
+        </div>
+
+        <!-- Grid -->
+        <div class="product-grid" id="productGrid">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- No results -->
+        <div class="no-results hidden" id="noResults">
+          <div class="no-results__icon">🔍</div>
+          <h3>No products found</h3>
+          <p>Try adjusting your filters or search term.</p>
+          <button class="btn btn--primary" onclick="app.resetFilters()">Reset Filters</button>
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination" id="pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ BOTTOM PROMO BANNER ═══════════════════════════ -->
+  <section class="bottom-banner">
+    <div class="bottom-banner__inner">
+      <div class="bottom-banner__left">
+        <div class="bottom-banner__tagline">EXCLUSIVE MEMBERS</div>
+        <h2 class="bottom-banner__title">Join LUXE Club<br>& Get <em>20% OFF</em><br>Your First Order</h2>
+        <p class="bottom-banner__desc">Access exclusive deals, early access to new arrivals, and free express shipping on every order.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email address" class="newsletter-input" required />
+          <button type="submit" class="btn btn--primary">Join Now</button>
+        </form>
+        <p class="newsletter-legal">No spam, ever. Unsubscribe any time.</p>
+      </div>
+      <div class="bottom-banner__right">
+        <div class="bottom-banner__stats">
+          <div class="stat"><span class="stat__num">50K+</span><span class="stat__label">Happy Customers</span></div>
+          <div class="stat"><span class="stat__num">500+</span><span class="stat__label">Brands</span></div>
+          <div class="stat"><span class="stat__num">4.9★</span><span class="stat__label">Avg Rating</span></div>
+          <div class="stat"><span class="stat__num">Free</span><span class="stat__label">Returns</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="footer">
+    <div class="footer__main container">
+      <div class="footer__brand">
+        <a href="#" class="footer__logo">LUXE <span>BOUTIQUE</span></a>
+        <p class="footer__desc">Curated fashion & lifestyle products for the discerning individual.</p>
+        <div class="footer__socials">
+          <a href="#" class="footer__social" aria-label="Instagram">IG</a>
+          <a href="#" class="footer__social" aria-label="Twitter">TW</a>
+          <a href="#" class="footer__social" aria-label="Pinterest">PT</a>
+          <a href="#" class="footer__social" aria-label="TikTok">TK</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h5 class="footer__heading">Shop</h5>
+        <a href="#" class="footer__link">New Arrivals</a>
+        <a href="#" class="footer__link">Best Sellers</a>
+        <a href="#" class="footer__link">Sale</a>
+        <a href="#" class="footer__link">Brands</a>
+        <a href="#" class="footer__link">Gift Cards</a>
+      </div>
+      <div class="footer__col">
+        <h5 class="footer__heading">Help</h5>
+        <a href="#" class="footer__link">FAQs</a>
+        <a href="#" class="footer__link">Shipping & Returns</a>
+        <a href="#" class="footer__link">Size Guide</a>
+        <a href="#" class="footer__link">Track Order</a>
+        <a href="#" class="footer__link">Contact Us</a>
+      </div>
+      <div class="footer__col">
+        <h5 class="footer__heading">Company</h5>
+        <a href="#" class="footer__link">About Us</a>
+        <a href="#" class="footer__link">Careers</a>
+        <a href="#" class="footer__link">Press</a>
+        <a href="#" class="footer__link">Sustainability</a>
+        <a href="#" class="footer__link">Affiliate</a>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <p>© 2026 LUXE Boutique. All rights reserved.</p>
+      <div class="footer__bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════ CART DRAWER ═══════════════════════════ -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer__header">
+      <h3>Your Cart <span id="cartItemCount">(0)</span></h3>
+      <button class="cart-drawer__close" id="cartClose">✕</button>
+    </div>
+    <div class="cart-drawer__body" id="cartBody">
+      <div class="cart-empty" id="cartEmpty">
+        <div class="cart-empty__icon">🛍</div>
+        <p>Your cart is empty</p>
+        <button class="btn btn--primary" onclick="app.closeCart()">Continue Shopping</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+    </div>
+    <div class="cart-drawer__footer" id="cartFooter">
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <span id="cartSubtotal">$0.00</span>
+      </div>
+      <div class="cart-shipping-note">🚚 Free shipping on orders over $75</div>
+      <button class="btn btn--primary btn--full">Checkout</button>
+      <button class="btn btn--ghost btn--full" onclick="app.closeCart()">Continue Shopping</button>
+    </div>
+  </aside>
+
+  <!-- ═══════════════════════════ MOBILE FILTER BTN ═══════════════════════════ -->
+  <button class="filter-fab" id="filterFab">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="6" x2="20" y2="6"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="11" y1="18" x2="13" y2="18"/></svg>
+    Filters
+  </button>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
